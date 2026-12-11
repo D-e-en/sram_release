@@ -1,0 +1,77 @@
+********************************************************************************
+Product   : Virtuoso(R) XStream Out
+Program   : @(#)$CDS: strmout version 6.1.5 12/12/2012 15:27 (sjfdl071) $
+          : sub-version  IC6.1.5.500.15 
+Started at: 11-Dec-2026  08:58:52
+User Name : buet
+Host Name : cadence
+Directory : /home/buet
+CADENCE Design Systems, Inc.
+********************************************************************************
+Info: Cellview Rev Num:99,  Tech Rev Num:59
+
+INFO (XSTRM-217): Reading the layer map file, /home/buet/cadence/gpdk090_v4.6/libs.oa22/gpdk090/gpdk090.layermap
+INFO (XSTRM-162): You have not used the viaMap option. If the OpenAccess design has native oaVia instances, use the -viaMap option for preserving oaVia instances in a Stream Out - Stream In round trip. Using the -viaMap option improves performance and VM usage of applications using the Streamed-In design.  For details on the viaMap option, refer to the "Design Data Translator's Reference" guide for XStream.
+
+Summary of Options :
+library                                 SRAM90
+strmFile                                /home/buet/sram_4x4.gds
+topCell                                 sram_4x4
+view                                    layout
+logFile                                 strmOut.log
+techLib                                 gpdk090
+layerMap                                /home/buet/cadence/gpdk090_v4.6/libs.oa22/gpdk090/gpdk090.layermap
+case                                    Preserve
+convertDot                              node
+
+INFO (XSTRM-223): 1. Translating cellView gpdk090/M2_M1v/layout as STRUCTURE M2_M1v_0
+INFO (XSTRM-223): 2. Translating cellView gpdk090/M3_M2v/layout as STRUCTURE M3_M2v_1
+INFO (XSTRM-223): 3. Translating cellView gpdk090/M4_M3v/layout as STRUCTURE M4_M3v_2
+INFO (XSTRM-223): 4. Translating cellView gpdk090/M1_POv/layout as STRUCTURE M1_POv_3
+INFO (XSTRM-223): 5. Translating cellView SRAM90/inv_x1/layout as STRUCTURE inv_x1
+INFO (XSTRM-223): 6. Translating cellView SRAM90/nand3_x1/layout as STRUCTURE nand3_x1
+INFO (XSTRM-180): You have not used the objectMap option. The design has instance(s) of at least one of following OpenAccess objects: oaBlockage, oaBoundary, oaRow, and oaMarker. Any information about these objects will not be translated into the generated stream file. Use the objectMap option to translate/preserve these objects using XStream. For details on the objectMap option, refer to the "Design Data Translator's Reference" guide for XStream.
+INFO (XSTRM-223): 7. Translating cellView SRAM90/dec2to4/layout as STRUCTURE dec2to4
+INFO (XSTRM-223): 8. Translating cellView SRAM90/wr_col/layout as STRUCTURE wr_col
+INFO (XSTRM-223): 9. Translating cellView SRAM90/rd_col/layout as STRUCTURE rd_col
+INFO (XSTRM-223): 10. Translating cellView SRAM90/tap_cell/layout as STRUCTURE tap_cell
+INFO (XSTRM-223): 11. Translating cellView SRAM90/sram8t/layout as STRUCTURE sram8t
+INFO (XSTRM-223): 12. Translating cellView SRAM90/sram8t_array4x4/layout as STRUCTURE sram8t_array4x4
+INFO (XSTRM-223): 13. Translating cellView SRAM90/sram_4x4/layout as STRUCTURE sram_4x4
+INFO (XSTRM-236): A path with a rounded extension, an acute angle or a length segment less than half width is encountered at (-580, 1920). This path will be written as a boundary record in the GDS file.
+INFO (XSTRM-236): A path with a rounded extension, an acute angle or a length segment less than half width is encountered at (-580, 8820). This path will be written as a boundary record in the GDS file.
+INFO (XSTRM-236): A path with a rounded extension, an acute angle or a length segment less than half width is encountered at (-580, 15720). This path will be written as a boundary record in the GDS file.
+INFO (XSTRM-236): A path with a rounded extension, an acute angle or a length segment less than half width is encountered at (-580, 22620). This path will be written as a boundary record in the GDS file.
+INFO (XSTRM-223): 14. Translating cellView gpdk090/pmos1v/layout as STRUCTURE pmos1v_0
+INFO (XSTRM-223): 15. Translating cellView gpdk090/nmos1v/layout as STRUCTURE nmos1v_1
+INFO (XSTRM-223): 16. Translating cellView gpdk090/nmos1v/layout as STRUCTURE nmos1v_2
+INFO (XSTRM-223): 17. Translating cellView gpdk090/nmos1v/layout as STRUCTURE nmos1v_3
+INFO (XSTRM-223): 18. Translating cellView gpdk090/pmos1v/layout as STRUCTURE pmos1v_4
+INFO (XSTRM-223): 19. Translating cellView gpdk090/pmos1v/layout as STRUCTURE pmos1v_5
+INFO (XSTRM-223): 20. Translating cellView gpdk090/nmos1v/layout as STRUCTURE nmos1v_6
+
+Summary of Objects Translated:
+	Scalar Instances:                       67
+	Array Instances:                        0
+	Polygons:                               0
+	Paths:                                  317
+	Rectangles:                             283
+	Lines:                                  0
+	Arcs:                                   0
+	Donuts:                                 0
+	Dots:                                   0
+	Ellipses:                               0
+	Boundaries:                             0
+	Area Blockages:                         0
+	Layer Blockages:                        0
+	Area Halos:                             0
+	Markers:                                0
+	Rows:                                   0
+	Standard Vias                           184
+	Custom Vias:                            0
+	Pathsegs:                               0
+	Text:                                   0
+	Cells:                                  20
+
+Elapsed Time: 1.9s   User Time: 0.3s   CPU Time: 0.6s   Peak VM: 836KB
+INFO (XSTRM-234): Translation completed. '0' error(s) and '0' warning(s) found.
